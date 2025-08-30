@@ -1,0 +1,10 @@
+add
+Moscow
+500
+300
+2560
+true
+DEMARCHY
+MEDIUM
+556
+save

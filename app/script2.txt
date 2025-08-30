@@ -1,0 +1,12 @@
+execute_script /home/lena/IdeaProjects/dubletwo_laba5/app/script1.txt
+add
+Moscow
+500
+300
+2560
+true
+DEMARCHY
+MEDIUM
+556
+save
+exit
